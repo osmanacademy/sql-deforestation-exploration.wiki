@@ -1,0 +1,1 @@
+# A project from Udacity SQL Nanodegree Program, where a student must apply his acquired basic SQL knowledge to graduate.# 
