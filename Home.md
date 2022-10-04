@@ -1,4 +1,4 @@
-# Welcome to the sql-project-1 wiki!
+# Welcome to the Deforestation Exploration wiki!
 
 This project is called Deforestation Exploration. In this project a student has to emulate a data analyst for ForestQuery, a non-profit organization, on a mission to reduce deforestation around the world and which raises awareness about this important environmental topic.
 
